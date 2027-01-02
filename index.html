@@ -1370,7 +1370,7 @@ async function triggerUpdate() {
 
 async function pollWorkflowRun(repo, token, btn) {
   let attempts = 0;
-  const maxAttempts = 60; // Max 5 minutes (60 * 5s)
+  const maxAttempts = 180; // Max 15 minutes (180 * 5s)
 
   while (attempts < maxAttempts) {
     attempts++;
